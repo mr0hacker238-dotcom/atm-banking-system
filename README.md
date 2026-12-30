@@ -1,3 +1,3 @@
 # atm-banking-system
 # modules 
-> ffg
+> pandas , matplotlib.pyplot , mysql-connector-python , pymysql .
